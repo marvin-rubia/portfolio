@@ -8,4 +8,6 @@ Ch1: Graphical Excellence
 • A visualization can easily show the few outliers in the data. 
 • Random thought: biological sex is an important variable to analyze diseases. For example, we can create 2 heat maps for each cancer type (one for each sex), especially if we print the maps, so we cannot filter by sex.
 • Limitation of maps: the geographic area is not necessarily proportional to population. So, risk per N people is a common metric to visualize instead of absolute counts. 
+• One of the first data maps was Edmond Halley's 1686 chart showing trade winds and monsoons on a world map. Although Halley intentionally drew areas with lines closer together to imply stronger winds than other areas, it wasn't until the 1750s that a plot of exact quantitative information was invented. 
 • 
+
