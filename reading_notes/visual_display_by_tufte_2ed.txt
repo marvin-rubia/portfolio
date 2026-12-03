@@ -14,4 +14,5 @@ Ch1: Graphical Excellence
 • The problem with time-series is that it may not necessarily show causality.
 • "Small multiple" (like McRae's 1979 chart of three pollutants of Southern California) are economical. Once the viewer understand the small multiple, it should be easy to understand the story of the whole chart. 
 • The first set of graphics in history were variables tied to physical world (map or map-like insight). By 1800s, graphical design began to display other insights not tied to physical world, thanks to the work of Playfair and Lambert.
+• "Graphical excellence consists of complex ideas communicated with clarity, precision, and efficiency."
 
