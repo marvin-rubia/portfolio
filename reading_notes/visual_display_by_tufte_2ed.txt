@@ -6,9 +6,12 @@ Preface and Introduction
 Ch1: Graphical Excellence
 • Graphical displays should induce the viewer to think about the substance rather than about methodology, design, etc., and should encourage them to compare different pieces of data at different levels (broad and granular), and graphical displays should be closely integrated with statistical and verbal descriptions of a dataset.
 • A visualization can easily show the few outliers in the data. 
-• Random thought: biological sex is an important variable to analyze diseases. For example, we can create 2 heat maps for each cancer type (one for each sex), especially if we print the maps, so we cannot filter by sex.
+• Random thought: biological sex is an important variable to analyze diseases. For example, we can create 2 heat maps for each cancer type (one for each sex), especially if we print the maps, so instead of filtering by sex, show both charts, one for each sex.
 • Limitation of maps: the geographic area is not necessarily proportional to population. So, risk per N people is a common metric to visualize instead of absolute counts. 
 • One of the first data maps was Edmond Halley's 1686 chart showing trade winds and monsoons on a world map. Although Halley intentionally drew areas with lines closer together to imply stronger winds than other areas, it wasn't until the 1750s that a plot of exact quantitative information was invented. 
 • Time-series plot is the most frequently used type of chart.
 • "Graphics should be reserved for the richer, more complex, more difficult statistical material." Tufte argued that simple linear changes can be described by two numbers, instead of wasting ink to chart.
+• The problem with time-series is that it may not necessarily show causality.
+• "Small multiple" (like McRae's 1979 chart of three pollutants of Southern California) are economical. Once the viewer understand the small multiple, it should be easy to understand the story of the whole chart. 
+• The first set of graphics in history were variables tied to physical world (map or map-like insight). By 1800s, graphical design began to display other insights not tied to physical world, thanks to the work of Playfair and Lambert.
 
