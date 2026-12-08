@@ -19,4 +19,8 @@ Ch1: Graphical Excellence
 Ch2: Graphical Integrity
 • "Graphical excellence begins with telling the truth about the data."
 • 2 principles: (1) The representation of numbers on the graphic shuold be proportional to the numerical quantities represented. (2) Clear and detailed labeling should be used to defeat graphical distortion and ambiguity
+• Lie factor = size of effect shown in graphic / size of effect in data
+• In practice, distortions are often overstatement (as displayed) of the underlying data.
+• 
+
 
