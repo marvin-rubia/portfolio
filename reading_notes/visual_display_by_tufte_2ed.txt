@@ -21,6 +21,7 @@ Ch2: Graphical Integrity
 • 2 principles: (1) The representation of numbers on the graphic shuold be proportional to the numerical quantities represented. (2) Clear and detailed labeling should be used to defeat graphical distortion and ambiguity
 • Lie factor = size of effect shown in graphic / size of effect in data
 • In practice, distortions are often overstatement (as displayed) of the underlying data.
-• In time-series displays of money, always prefer to visualize inflation-adjusted per capita than absolute monetary units. 
+• In time-series displays of money, always prefer to visualize inflation-adjusted per capita than absolute monetary units.
+• Do NOT use 2d or 3d shapes to represent one-dimensional quantity.
 
 
