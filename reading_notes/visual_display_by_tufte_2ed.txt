@@ -23,5 +23,6 @@ Ch2: Graphical Integrity
 • In practice, distortions are often overstatement (as displayed) of the underlying data.
 • In time-series displays of money, always prefer to visualize inflation-adjusted per capita than absolute monetary units.
 • Do NOT use 2d or 3d shapes to represent one-dimensional quantity.
+• Show data variation, not design variation. The design should display the accurate proportional change or comparison based on data.
 
 
