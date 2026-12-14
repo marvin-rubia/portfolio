@@ -25,4 +25,9 @@ Ch2: Graphical Integrity
 • Do NOT use 2d or 3d shapes to represent one-dimensional quantity.
 • Show data variation, not design variation. The design should display the accurate proportional change or comparison based on data.
 
+Ch3: Sources of Graphical Integrity and Sophistication
+• "If the statistics are boring, then you've got the wrong numbers."
+• Graphics are for everybody, not just for unsophisticated readers who do not want to be overwhelmed by factual words. It is designer's responsibility to trust their readers and to create meaningful and truthful graphics. 
+• Japan has statistics day?!
+• 
 
