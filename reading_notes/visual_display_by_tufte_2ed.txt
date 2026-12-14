@@ -29,5 +29,5 @@ Ch3: Sources of Graphical Integrity and Sophistication
 • "If the statistics are boring, then you've got the wrong numbers."
 • Graphics are for everybody, not just for unsophisticated readers who do not want to be overwhelmed by factual words. It is designer's responsibility to trust their readers and to create meaningful and truthful graphics. 
 • Japan has statistics day?!
-• 
+• Many publications ignore graphics that illustrate 2 variables and that are not time-series nor map.
 
