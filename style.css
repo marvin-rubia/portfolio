@@ -578,3 +578,25 @@ html, body {
     margin-bottom: 0;
 }
 
+/* 2027 Reading Goals Image & Caption */
+.reading-goals-figure {
+    margin: 20px auto 0;
+    max-width: 700px;
+}
+
+.reading-goals-img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+    display: block;
+}
+
+.reading-goals-caption {
+    margin-top: 12px;
+    font-size: 0.95rem;
+    color: var(--text-secondary);
+    font-style: italic;
+    text-align: center;
+}
