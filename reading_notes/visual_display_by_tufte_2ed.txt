@@ -31,3 +31,8 @@ Ch3: Sources of Graphical Integrity and Sophistication
 • Japan has statistics day?!
 • Many publications ignore graphics that illustrate 2 variables and that are not time-series nor map.
 
+Ch4: Data-Ink and Graphical Redesign
+• Above all else show the data
+• data-ink ratio = proportion of graphic's ink devoted to the non-redundant display of data information
+• 
+
