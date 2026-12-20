@@ -34,5 +34,6 @@ Ch3: Sources of Graphical Integrity and Sophistication
 Ch4: Data-Ink and Graphical Redesign
 • Above all else show the data
 • data-ink ratio = proportion of graphic's ink devoted to the non-redundant display of data information
-• 
+• Tufte suggests an improvement to Marey's train schedule plot and that is expanding the horizontal time so that every line is continuous from reading left to right, without going back and traverses back to the left of Marey's chart.
+• Erase non-data ink and redudant data-ink.
 
