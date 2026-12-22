@@ -37,3 +37,7 @@ Ch4: Data-Ink and Graphical Redesign
 • Tufte suggests an improvement to Marey's train schedule plot and that is expanding the horizontal time so that every line is continuous from reading left to right, without going back and traverses back to the left of Marey's chart.
 • Erase non-data ink and redudant data-ink.
 
+Ch5: Chartjunk: Vibrations, Grids, Ducks
+• Moire vibrations (those with intereference like pattern in physics) is unnecessary to graphics if they don't add any information.
+
+
