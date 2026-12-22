@@ -38,6 +38,10 @@ Ch4: Data-Ink and Graphical Redesign
 • Erase non-data ink and redudant data-ink.
 
 Ch5: Chartjunk: Vibrations, Grids, Ducks
-• Moire vibrations (those with intereference like pattern in physics) is unnecessary to graphics if they don't add any information.
+• Moire vibrations (those with intereference-like pattern in physics) is unnecessary to graphics if they don't add any information.
+• Tufte hates bold grid lines. I hate it too. 
+• Grid lines, if needed, should be gray and thin. So viewer can focus on actual data points.
+• Ducks are what Tufte calls for data graphics where decorative forms, computer debris, or graphical style overtake the quantitative information
+• Tufte quotes architect Augustus Pugin: "It is all right to decorate construction but never construct decoration."
 
 
