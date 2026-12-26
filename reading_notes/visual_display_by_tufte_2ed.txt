@@ -45,6 +45,6 @@ Ch5: Chartjunk: Vibrations, Grids, Ducks
 • Tufte quotes architect Augustus Pugin: "It is all right to decorate construction but never construct decoration."
 
 Ch6: Maximizing Data-Ink Ratio
-• I'm not sure if I agree to Tufte's suggestion to revise convetional charts. It's true some inks being displayed should be removed, but the dot-dash-plot alternative suggestion is too much, as well as the range-frame scatter plot. It's true though, that we can remove the "box" in a chart, which means to remove the vertical axis (on the right) and the horizontal axis (on the top) that do not have ticks and labels.
+• I'm not sure if I agree with Tufte in his idea of revising conventional charts. It's true that some inks being displayed should be removed, but the dot-dash-plot alternative suggestion is too much, as well as the range-frame scatter plot. It's true though that we can remove the "box" in a chart, which means to remove the vertical axis (on the right) and the horizontal axis (on the top) that do not have ticks and labels.
 
 
