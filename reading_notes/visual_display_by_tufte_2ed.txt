@@ -50,7 +50,7 @@ Ch6: Data-Ink Maximization and Graphical Design
 Ch7: Multifunctioning Graphical Elements
 • Data measure is the actual element that locates or plots the data in the chart. 
 • This data measure can be used to imply something about the data. For example, in this chapter, Tufte shows Ayres' graph called "The War with Germany" (1919) which has the x axis as the month-year (from Jun 1917 to Oct 1918) with the plotted measures as the actual Divisions deployed in France. It is a smart way to use as the digits as the Divisions themselves listed per month. Another interesting example is a 1951 chart that shows how U.S. states once differed in their engineering standards for painting lane stripes on road pavement. 
-• Axis marks can be designed to only show the data numbers themselves (but the axis marks are still proportionally distanced from each other). This can be done for both x and y axes. But I feel like the few examples Tufte highlighted for this technique can be transformed to a simple table. 
+• Axis marks can be designed to only show the data numbers themselves (but the axis marks are still proportionally distanced from each other). This can be done for both x and y axes. But I feel like the few examples Tufte highlighted for this technique can be transformed to a simple table. Likewise, the last graphic shown on 1970-vs-1979 of current receipts of government as a % of GDP can be transformed into a 4-column table (country, 1970 value, 1979 value, change). And we can even color the change cells by red if it is a decline, and green for increase.
 
 
 
