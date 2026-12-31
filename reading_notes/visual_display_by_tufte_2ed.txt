@@ -53,6 +53,12 @@ Ch7: Multifunctioning Graphical Elements
 • The graphic on Tungsten's thermal conductivity is also nicely done, as it displays the line per study (both past and present) with a heavy black line for the recommended Tungsten's thermal conductivity as a function of Kelvin temperature.
 • Axis marks can be designed to only show the data numbers themselves (but the axis marks are still proportionally distanced from each other). This can be done for both x and y axes. But I feel like the few examples Tufte highlighted for this technique can be transformed to a simple table. Likewise, the last graphic shown on 1970-vs-1979 of current receipts of government as a % of GDP can be transformed into a 4-column table (country, 1970 value, 1979 value, change). And we can even color the change cells by red if it is a decline, and green for increase.
 
+Ch8: High-Resolution Data Graphics
+• In this chapter Tufte discusses the concept of data density, amount of data per area of display. He argues that graphics should have a higher data density. If the idea only has low data density, it may well be described into words or displayed as table instead. 
+• In his analysis, scientific journals tend to have high density plots, with Nature magazine having the highest in his list, around 48 numbers per square inch, followed by Journal of the Royal Statistical Society at 27.
+• For high density information, often the solution is to plot small multiples. It dissects the information into meaningful categories with the same axes. A nice example is given by the hourly average distribution of reactive hydrocarbon emissions over 23 hours of Los Angeles air pollution  (G.J. McRae).
+• Tufte also explains the utility of sparklines, the paragraph-friendly and small chart often used in financial world. They pack high information without confusion. Websites on investing often display sparklines for each stock's recent 3-month price movement. A smart use of color is recommended for differentiating something in a sparkline.
+
 
 
 
