@@ -58,7 +58,16 @@ Ch8: High-Resolution Data Graphics
 • In his analysis, scientific journals tend to have high density plots, with Nature magazine having the highest in his list, around 48 numbers per square inch, followed by Journal of the Royal Statistical Society at 27.
 • For high density information, often the solution is to plot small multiples. It dissects the information into meaningful categories with the same axes. A nice example is given by the hourly average distribution of reactive hydrocarbon emissions over 23 hours of Los Angeles air pollution  (G.J. McRae).
 • Tufte also explains the utility of sparklines, the paragraph-friendly and small chart often used in financial world. They pack high information without confusion. Websites on investing often display sparklines for each stock's recent 3-month price movement. A smart use of color is recommended for differentiating something in a sparkline.
+• "For non-data-ink, less is more. For data-ink, less is a bore." - E.Tufte
 
-
+Ch9: Aesthetics and Technique in Data Graphical Design
+• This last chapter is about aesthetics, the final touch on graphical excellence.
+• "Graphical elegance is often found in simplicity of design and complexity of data."
+• His supertable on different groups voting numbers for President (1976, 1980) is a nice example. 
+• Tufte hates pie chart: "A table is nearly always better than a dump pie chart; the only worse design than a pie chart is several of them."
+• Meaningful short text explainer overlayed on chart is recommended, as long as it adds value to interpreting the plot.
+• The 1979 chart from NY Times on Some Winners and Losers in the Forecasting Game is an amazing plot that transforms story paragraphs into a digestible visualization. 
+• Prefer wider on horizontal and shorter on vertical. Humans naturally read left to right, so interpreting information along the horizontal is recommended, as much as possible.
+• Similarly, graphic labels should be a one line (from left to right) instead of a block of words stacked vertically. 
 
 
